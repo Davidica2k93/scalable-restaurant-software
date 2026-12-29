@@ -44,3 +44,13 @@ float Masa::total_table()
     return total;
 
 }
+
+void Masa::afiseaza_ultima_comanda(){
+    if(Comenzi.empty())
+    {
+        cout<<"\nMasa nu are nicio comanda";
+        return;
+    }
+    Comenzi.back().afiseaza_comanda();
+
+}

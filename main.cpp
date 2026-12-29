@@ -87,7 +87,7 @@ try{
 //show_table()
 //adaug acum si o functie care sa calculeze pretul pentru fiecare pozitie in parte respectiv pentru intreaga comanda.
 
-restaurant.get_table(optiune).Comenzi.back().afiseaza_comanda();
+restaurant.get_table(optiune).afiseaza_ultima_comanda();
 
 
 // ----------------------CONSOLA-------------

@@ -31,7 +31,7 @@ void Interfata::command_show_table(stringstream &ss)
     else
     {   
        cout<<restaurant.get_table(id_masa)<<endl;
-       restaurant.get_table(id_masa).Comenzi.back().afiseaza_comanda();
+       restaurant.get_table(id_masa).afiseaza_ultima_comanda();
 
        cout<<"\n\nTOTALUL MESEI:"<<GREEN<<restaurant.get_table(id_masa).total_table()<<RESET;
 
