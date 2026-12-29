@@ -1,0 +1,9 @@
+1,Bruschetta,starter,1805,true 
+2,Pizza Margherita,main,3200,true 
+3,Tiramisu,dessert,2200,true 
+4,Coca Cola,drink,900,true 
+5,Cristi,human,-100,false
+6,Coca Cola,drink,1230,true
+7,David,desert,12399,false
+2,Ana,main,123,true
+9,Mama,sour,-1030,false
