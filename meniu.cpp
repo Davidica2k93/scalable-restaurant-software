@@ -2,7 +2,7 @@
 
 const char* const ROSU  = "\033[31m";
 const char* const RESET = "\033[0m";
-
+const char* const BOLD  = "\033[1m";
 using namespace std;
 
 const Produs Meniu::Parseaza_linie(const string &line,int cnt)
@@ -78,10 +78,18 @@ void Meniu::Incarca_meniu(const string &fis)
 
 void Meniu::afiseaza_meniu(){
 
-    for(auto i:catalog)
-    {
-        cout<<i;
+    vector<string>categorii={"starter","main","desert","drink"};
+    int cnt=0;
+
+    for(cnt=0;cnt<categorii.size();cnt++){
+        cout<<BOLD<<"\n\n==="<<categorii[cnt]<<"==="<<RESET;
+            for(auto i:catalog){
+       
+            if(i.get_category()==categorii[cnt])
+            cout<<i;
+        }
     }
+    
 
 }
 

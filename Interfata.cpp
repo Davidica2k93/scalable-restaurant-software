@@ -4,7 +4,7 @@
 const char* const GREEN = "\033[32m";
 const char* const RESET = "\033[0m";
 const char* const RED  = "\033[31m";
-
+const char* const BOLD  = "\033[1m";
 
 using namespace std;
 
@@ -47,7 +47,7 @@ void Interfata::command_add_item(stringstream &ss)
     string obs;
     ss>>id_masa>>id_produs>>cantitate;
 
-    getline(ss,obs);
+    getline(ss>>ws,obs);//sa nu ia si spatiul de dupa cantitate
 
     if(id_masa>restaurant.get_nr_tables()||id_masa<=0)throw runtime_error("Masa nu exista (Table ID must be >0 and <"+ to_string(restaurant.get_nr_tables())+")");
 
@@ -71,6 +71,7 @@ int Interfata::analizeaza_request(const string& line)
     if(comanda=="list-menu")    
     {   
         ok=1;
+        cout<<BOLD<<"\n======MENU======\n"<<RESET;
         meniu.afiseaza_meniu();
         
     }

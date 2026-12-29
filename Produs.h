@@ -26,6 +26,7 @@ class Produs
     string get_name()const{return name;};
     int get_ID()const{return id;};
     float get_price()const{return price;};
+    string get_category(){return category;};
 
     friend ostream& operator<<(ostream &out,const Produs& P);
 

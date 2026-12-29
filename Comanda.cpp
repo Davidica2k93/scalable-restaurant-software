@@ -21,7 +21,7 @@ void Comanda::adauga_pozitie(Pozitie & P)
         }
         cnt++;
     }
-    if(ok)pozitii[cnt].increase_quantity();
+    if(ok)pozitii[cnt].increase_quantity(P.get_cantitate());
 
     else pozitii.push_back(P);
        

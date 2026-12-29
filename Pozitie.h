@@ -26,7 +26,9 @@ class Pozitie
 
     string get_nume_produs()const{return item->get_name();};
     string get_observatie(){return observatie;};
-    void increase_quantity(){cantitate++;};
+    int get_cantitate(){return cantitate;};
+    
+    void increase_quantity(int cant){cantitate=cantitate+cant;};
 
     float get_pret(){return pret;};
 
